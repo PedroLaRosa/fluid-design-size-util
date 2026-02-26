@@ -2,6 +2,8 @@
 
 A zero-dependency browser tool that generates production-ready CSS `clamp()` expressions for fluid, responsive typography.
 
+**[Live demo →](https://fluid-design-css.surge.sh/)**
+
 <!-- Screenshot: open index.html, set defaults, and capture the tool with the output and live preview visible -->
 
 ---
