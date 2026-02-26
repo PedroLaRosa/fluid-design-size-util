@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluid Design Clamp Utility</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Fluid Design Clamp Utility</h1>
+        <p>Generate CSS clamp() values for responsive typography and sizing</p>
+
+        <form class="calculator">
+            <div class="input-group">
+                <label for="rootFontSize">Root Font Size (px):</label>
+                <input type="number" id="rootFontSize" value="16" min="1">
+            </div>
+
+            <div class="input-group">
+                <label for="minSize">Min Size (px):</label>
+                <input type="number" id="minSize" value="32" min="1">
+            </div>
+
+            <div class="input-group">
+                <label for="maxSize">Max Size (px):</label>
+                <input type="number" id="maxSize" value="72" min="1">
+            </div>
+
+            <div class="input-group">
+                <label for="minScreen">Min Screen Size (px):</label>
+                <input type="number" id="minScreen" value="400" min="1">
+            </div>
+
+            <div class="input-group">
+                <label for="maxScreen">Max Screen Size (px):</label>
+                <input type="number" id="maxScreen" value="1400" min="1">
+            </div>
+
+            <button type="button" onclick="calculateClamp()">Calculate Clamp</button>
+        </form>
+
+        <div class="result">
+            <h2>Result:</h2>
+            <div class="clamp-output" id="clampOutput">
+                clamp(2rem, 4vw + 1rem, 4.5rem)
+            </div>
+            <button type="button" onclick="copyToClipboard()" class="copy-btn">Copy to Clipboard</button>
+        </div>
+
+        <div class="preview">
+            <h2>Live Preview:</h2>
+            <div class="preview-text" id="previewText">Sample Text</div>
+        </div>
+
+        <div class="explanation">
+            <h2>How it works:</h2>
+            <p>This utility converts your pixel-based inputs into a CSS clamp() function that creates fluid, responsive sizing.</p>
+            <ul>
+                <li><strong>Min value:</strong> Converted to rem units</li>
+                <li><strong>Preferred value:</strong> Uses vw units with rem offset for smooth scaling</li>
+                <li><strong>Max value:</strong> Converted to rem units</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
